@@ -1,0 +1,9 @@
+raw/
+data/
+out/
+*.tif
+*.gpkg
+*.pmtiles
+*.png
+*.qgz
+__pycache__/
