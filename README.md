@@ -1,6 +1,6 @@
 # Danube basin map
 
-These are the scripts behind my map of the Danube basin. It's a 100 × 58 cm printed poster and a 3D map in the browser, where you can follow the river from the Black Forest to the Black Sea.
+These are the scripts behind my map of the Danube basin. It's a 100 × 58 cm poster made for print, and a 3D map in the browser where you can follow the river from the Black Forest to the Black Sea.
 
 [3D map](https://stevedfq.github.io/danube/) · [more about the project](https://stevedfq.github.io/#danube)
 
@@ -16,11 +16,11 @@ I ran everything with the Python that comes with QGIS 3.44 (GDAL 3.13). The down
 2. `prep_vectors.py` saves the outline of that basin and all the rivers that drain into the Danube
 3. `tiles.py` lists the elevation tiles under the basin. The poster frame is bigger, so I added the tiles around it too, 339 in total
 4. `check_tiles.py` finds broken downloads
-5. `process_dem.py` joins the tiles, reprojects them to 100 m cells (Lambert equal-area, centred on 46° N, 19° E) and makes the hillshade
+5. `process_dem.py` joins the tiles, reprojects them to 100 m cells (Lambert equal-area, centred on 46° N, 19° E) and makes the hillshade and the slope
 6. `derdap.py` does the same at 30 m for the Iron Gates gorge, the small map on the poster
 7. `clip_ne.py` cuts seas, lakes, borders and places from Natural Earth
 8. `osm_water.py` turns OpenStreetMap water into polygons for the gorge
-9. `preview.py` makes a small picture, to check the colours before the long render
+9. `preview.py` makes a smaller picture, to check the colours before the long render
 10. `render_relief.py` renders the full relief and greys out the land that drains elsewhere
 11. `prep_labels.py` prepares the labels for cities, mountains, seas, countries and rivers
 12. `poster.py` builds the QGIS project and the print layout and exports it, for example `python-qgis-ltr.bat poster.py 300 out/poster pdf`
